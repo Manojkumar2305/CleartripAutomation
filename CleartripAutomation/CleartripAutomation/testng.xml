@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="CleartripAutomationSuite">
+
+ <test name="CleartripTest">
+
+   <classes>
+     <class name="com.cleartrip.tests.CleartripTest"/>
+   </classes>
+
+ </test>
+
+</suite>
